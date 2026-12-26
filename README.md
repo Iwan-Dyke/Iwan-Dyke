@@ -1,19 +1,22 @@
-![Banner](https://raw.githubusercontent.com/Iwan-Dyke/Iwan-Dyke/main/banner.svg)
+![Iwan Dyke – Lead Data Product Engineer](https://raw.githubusercontent.com/Iwan-Dyke/Iwan-Dyke/main/banner.svg)
 
 ## Hi, I'm Iwan
 
-Data and platform engineer with ~8 years in the field, currently transitioning into software and infrastructure engineering.
+I'm a Lead Data Product Engineer with around eight years of experience in data engineering, platform design and software development.
 
-I build reliable data platforms and internal tooling — with a focus on developer experience, reducing friction, and making systems observable and maintainable.
+I build reliable data products, design systems that reduce complexity, and develop the people who build them. I'm particularly interested in data quality, knowledge representation, automation and making engineering teams more effective and autonomous.
 
-### What I work with
+### What I care about
 
-- **Data & compute:** Databricks (Azure), Spark, Delta Lake, ADF, SQL
-- **Cloud & infra:** Azure, Terraform, Docker, Drone CI
-- **Languages:** Python, SQL, Go, Bash
-- **Interests:** Platform engineering, developer experience, data quality, observability, automation
+- **Data architecture:** reliable, maintainable data products, data modelling and evidence of correctness.
+- **Engineering leadership:** clear direction, shared judgement, practical standards and teams that can deliver independently.
+- **Developer experience:** reducing friction through tooling, automation and thoughtful interfaces.
+- **Knowledge systems:** making information traceable, connected and useful for human and machine reasoning.
 
-### Currently
+### Selected projects
 
-- Building platform tooling and infrastructure around Databricks on Azure
-- Exploring software engineering patterns and practices
+- [**KNOT**](https://github.com/Iwan-Dyke/knot) — a local-first tool for connected notes and tracing claims back to supporting evidence.
+- [**SIFFT**](https://github.com/Iwan-Dyke/sifft) — a Python and Spark ingestion framework for repeatable file processing, validation and Delta table writes.
+- [**Emacs Workbench**](https://github.com/Iwan-Dyke/emacs-workbench) — an integrated Doom Emacs workspace for engineering, projects, notes and developer tools.
+
+I enjoy working across architecture, engineering and leadership, especially where better systems help people do better work.
